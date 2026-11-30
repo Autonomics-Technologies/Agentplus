@@ -140,7 +140,5 @@ npm run lint
 npm run build
 ```
 
-## Limitations
 
-AgentPulse is a single-workspace demonstration. It does not include authentication, external LLM integration, realtime subscriptions, or production alert delivery. Seeded activity is illustrative, and activity-duration metrics are estimates.
 ```
