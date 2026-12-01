@@ -5,7 +5,6 @@
 
 AgentPulse is a portfolio project that demonstrates how organizations could understand AI-agent usage through event-based activity tracking, employee and agent sessions, analytics, and idle alerts.
 
-> **Demo only:** Data is seeded and illustrative. AgentPulse is not connected to or monitoring a real workforce.
 
 ## What it demonstrates
 
